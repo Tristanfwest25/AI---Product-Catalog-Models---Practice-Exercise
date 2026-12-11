@@ -89,3 +89,26 @@ if __name__ == "__main__":
         for p in products:
             print(f"  {p.name} — ${p.price:.2f} — Category: {p.category.name}")  # Print each product's name, price, and its category name
     
+    
+    
+    # OUTPUT:
+    # Products in stock:
+    #   Wireless Headphones — $79.99
+    #   Mechanical Keyboard — $129.99
+    #   Python Crash Course — $39.99
+    #   SQL for Beginners — $29.99
+    #   Yoga Mat — $34.99
+    #
+    # Products under $50 (cheapest first):
+    #   SQL for Beginners — $29.99
+    #   Yoga Mat — $34.99
+    #   USB-C Hub — $39.99
+    #   Python Crash Course — $39.99
+    #
+    # All products with category:
+    #   Wireless Headphones — $79.99 — Category: Electronics
+    #   Mechanical Keyboard — $129.99 — Category: Electronics
+    #   USB-C Hub — $39.99 — Category: Electronics
+    #   Python Crash Course — $39.99 — Category: Books
+    #   SQL for Beginners — $29.99 — Category: Books
+    #   Yoga Mat — $34.99 — Category: Sports
